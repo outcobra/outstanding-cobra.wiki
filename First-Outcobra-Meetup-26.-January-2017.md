@@ -109,9 +109,9 @@ Quality means good code quality (reviews) and user experience.
 
 ?
 
-# Responsive design, apps and browser compatability
+# Responsive design, Mobile App and browser compatability
 
-We want to make our app responsive in a dedicated sprint. We want to do this in one of the next sprints as it will get harder to do this as our frontend grows bigger.
+We want to make our WebApp responsive in a dedicated sprint. We want to do this in one of the next sprints as it will get harder to do this as our frontend grows bigger.
 
 A native app will not be implemented for now. What we are planning to do is release an app that consists of a WebView which embeds our webapp. We can add notification functionality to this app.
 
@@ -121,7 +121,7 @@ While we are doing the responsive design sprint, we also want to focus on browse
 >
 > Task: Create mockups for responsive pages
 >
-> Task: Plan to implement [Momentise all dates](https://github.com/outcobra/outstanding-cobra/issues/81) soon
+> Task: Plan to implement [Momentise all dates](https://github.com/outcobra/outstanding-cobra/issues/81) should be done in Sprint 8 or 9
 
 # Collaboration features
 
@@ -131,13 +131,14 @@ Those will be discussed after all the core features have been implemented comple
 
 We will be discussing the wizard after the open beta. It will be important later when we have actual "users" but that's a different story.
 
-A decision has been made that we'll be allowing the user to use subjects across multiple semesters. We haven't decided how we implement this yet though.
+A decision has been made that we'll be allowing the user to use subjects across multiple semesters. We haven't decided how we implement this yet though. The manage-ui shouldn't be affected by such a change.
+We also want to make schoolyears and semesters to be sort of clonable across multiple institutions and schoolclasses to enhance the UX (needs further discussion).
 
 > Task: Plan how to implement the subject-reuse
 
 # Authorization filter
 
-In a timeboxed manner, meaning half a sprint (one week), @needToRoll will be trying to fix the filter so that is works as intended. If he does not manage to get it working by then, we will be validating data manipulations on the service layer. This should be done before we start the open beta in August 2017.
+In a timeboxed manner, meaning half a sprint (one week), @needToRoll will be trying to fix the filter so that it works as intended. If he does not manage to get it working by then, we will be validating data manipulations on the service layer. This should be done before we start the open beta in August 2017.
 
 > Task: Plan [Fix RequestFilter](https://github.com/outcobra/outstanding-cobra/issues/67) for one of the coming sprints, adding the above information
 
