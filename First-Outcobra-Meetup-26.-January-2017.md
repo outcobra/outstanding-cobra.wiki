@@ -4,6 +4,8 @@
 
 [TOC]
 
+You can skip to the conclusion [here](#conclusion).
+
 # Agenda Items
 
 * Prioritization of the next features
@@ -158,4 +160,16 @@ TODO
 
 ## Tasks
 
-TODO
+| Task                                     |       Assignee       |        Done        |
+| ---------------------------------------- | :------------------: | :----------------: |
+| Add a column to the user stories to mark them as 'done' |     @needToRoll      | :heavy_check_mark: |
+| Update marks specification to reflect the changes |      @jmesserli      |                    |
+| Create mockups for the marks UI          |       @M4R1KU        |                    |
+| Create mockups for the timetable UI      |       @M4R1KU        |                    |
+| Update specification to contains those more specific definitions (timetable) |      @jmesserli      |                    |
+| Create issues for responsive design, browser compatability and app (<- this won't be too soon) |      @jmesserli      |                    |
+| Create mockups for responsive pages      |       @M4R1KU        |                    |
+| Plan to implement [Momentise all dates (#81)](https://github.com/outcobra/outstanding-cobra/issues/81) should be done in Sprint 8 or 9 |      @jmesserli      |                    |
+| Plan how to implement the subject-reuse  |     @needToRoll      |                    |
+| Plan [Fix RequestFilter (67)](https://github.com/outcobra/outstanding-cobra/issues/67) for one of the coming sprints, adding the above information |     @needToRoll      |                    |
+| Choose fitting license or write new one  | @outcobra/developers |                    |
