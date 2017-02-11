@@ -171,5 +171,5 @@ TODO
 | Create mockups for responsive pages      |       @M4R1KU        |                                          |
 | Plan to implement [Momentise all dates (#81)](https://github.com/outcobra/outstanding-cobra/issues/81) should be done in Sprint 8 or 9 |      @jmesserli      | :heavy_check_mark: (planned for Sprint 8) |
 | Plan how to implement the subject-reuse  |     @needToRoll      |                                          |
-| Plan [Fix RequestFilter (67)](https://github.com/outcobra/outstanding-cobra/issues/67) for one of the coming sprints, adding the above information |     @needToRoll      |                                          |
+| Plan [Fix RequestFilter (67)](https://github.com/outcobra/outstanding-cobra/issues/67) for one of the coming sprints, adding the above information |     @needToRoll      |  :heavy_check_mark: (attempt failed, [issue](https://github.com/outcobra/outstanding-cobra/issues/136) to implement different solution created)  |
 | Choose fitting license or write new one  | @outcobra/developers | :heavy_check_mark: (created [issue](https://github.com/outcobra/outstanding-cobra/issues/115)) |
