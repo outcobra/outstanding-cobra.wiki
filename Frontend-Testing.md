@@ -4,7 +4,15 @@ As part of the QA Sprint (11) we want to introduce unit tests for the frontend c
 
 # Components to test
 
-- one
-- two
-- three
+- oc-ui components with logic¨
+  - OCNavComponent
+  - OCCollapsible
+- AppComponent
+- TaskComponent
+- ManageComponent
+- OCValidators
+- DateUtil
+- ResponsiveHelper
+- HttpInterceptor
+- CreateUpdateDialog
 
