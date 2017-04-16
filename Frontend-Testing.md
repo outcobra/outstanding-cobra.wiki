@@ -4,7 +4,7 @@ As part of the QA Sprint (11) we want to introduce unit tests for the frontend c
 
 # Components to test
 
-- oc-ui components with logic¨
+- oc-ui components with logic
   - OCNavComponent
   - OCCollapsible
 - AppComponent
