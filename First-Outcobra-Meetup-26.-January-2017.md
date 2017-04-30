@@ -4,8 +4,6 @@
 
 [TOC]
 
-You can skip to the conclusion [here](#conclusion).
-
 # Agenda Items
 
 * Prioritization of the next features
@@ -154,22 +152,18 @@ We want to use a license which does not allow other entities to use our product 
 
 > Task: Choose fitting license or write new one
 
-# Conclusion
-
-TODO
-
 ## Tasks
 
 | Task                                     |       Assignee       |                   Done                   |
 | ---------------------------------------- | :------------------: | :--------------------------------------: |
 | Add a column to the user stories to mark them as 'done' |     @needToRoll      |            :heavy_check_mark:            |
 | Update marks specification to reflect the changes |      @jmesserli      |    :black_circle: (no changes needed)    |
-| Create mockups for the marks UI          |       @M4R1KU        |                                          |
-| Create mockups for the timetable UI      |       @M4R1KU        |                                          |
-| Update specification to contains those more specific definitions (timetable) |      @jmesserli      |                                          |
+| Create mockups for the marks UI          |       @M4R1KU        | :black_circle: Will be done in the QA sprint |
+| Create mockups for the timetable UI      |       @M4R1KU        | :black_circle: Will be done in the QA sprint |
+| Update specification to contains those more specific definitions (timetable) |      @jmesserli      |              :black_circle:              |
 | Create issues for responsive design, browser compatability and app (<- this won't be too soon) |      @jmesserli      | :heavy_check_mark: (created [responsive](https://github.com/outcobra/outstanding-cobra/issues/120), [compat](https://github.com/outcobra/outstanding-cobra/issues/121), [app](https://github.com/outcobra/outstanding-cobra/issues/122)) |
-| Create mockups for responsive pages      |       @M4R1KU        |                                          |
+| Create mockups for responsive pages      |       @M4R1KU        |            :heavy_check_mark:            |
 | Plan to implement [Momentise all dates (#81)](https://github.com/outcobra/outstanding-cobra/issues/81) should be done in Sprint 8 or 9 |      @jmesserli      | :heavy_check_mark: (planned for Sprint 8) |
-| Plan how to implement the subject-reuse  |     @needToRoll      |                                          |
-| Plan [Fix RequestFilter (67)](https://github.com/outcobra/outstanding-cobra/issues/67) for one of the coming sprints, adding the above information |     @needToRoll      |  :heavy_check_mark: (attempt failed, [issue](https://github.com/outcobra/outstanding-cobra/issues/136) created)  |
+| Plan how to implement the subject-reuse  |     @needToRoll      |             ? :black_circle:             |
+| Plan [Fix RequestFilter (67)](https://github.com/outcobra/outstanding-cobra/issues/67) for one of the coming sprints, adding the above information |     @needToRoll      | :heavy_check_mark: (attempt failed, [issue](https://github.com/outcobra/outstanding-cobra/issues/136) created) |
 | Choose fitting license or write new one  | @outcobra/developers | :heavy_check_mark: (created [issue](https://github.com/outcobra/outstanding-cobra/issues/115)) |
