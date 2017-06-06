@@ -3,7 +3,7 @@
 # Meetups
 * [First Outcobra Meetup 26. January 2017](https://github.com/outcobra/outstanding-cobra/wiki/First-Outcobra-Meetup-26.-January-2017)
 * [Second Outcobra Meetup 28. April 2017](Second-Outcobra-Meetup-28.-April-2017)
-* Third Meetup
+* [Third Outcobra Meetup 10. June 2017](https://github.com/outcobra/outstanding-cobra/wiki/Third-Outcobra-Meetup-10.-June-2017)
 
 # Technical
 * [Browser compatibility](https://github.com/outcobra/outstanding-cobra/wiki/Browser-compatibility)
