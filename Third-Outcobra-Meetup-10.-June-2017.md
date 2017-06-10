@@ -45,7 +45,8 @@ We bought the following domains:
 
 # Marks Ui
 We'll implement a solution as wireframed in the following pictures but without the checkboxes on the semester tabs.
-
+![Mobile](https://images.discordapp.net/attachments/279346869598027776/319889746165760010/Doxie_0043_1.png?width=605&height=651)
+![Desktop](https://images.discordapp.net/attachments/279346869598027776/319889747197689857/Doxie_0043_2.png?width=746&height=651)
 
 # Exams
 The Exam Ui will look similar to the task ui (as described below).
