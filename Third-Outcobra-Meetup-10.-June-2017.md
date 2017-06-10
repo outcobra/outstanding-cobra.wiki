@@ -39,16 +39,47 @@ QA only needs some mere frontend tests which we are kicking for now, since it's 
 Other unresolved issues have been moved to the current Sprint as they will be resolved in there.
 
 # Production Domain
-TODO
+We bought the following domains:
+* outcobra.school
+* outcobra.cloud
 
 # Marks Ui
-TODO
+We'll implement a solution as wireframed in the following pictures but without the checkboxes on the semester tabs.
+
 
 # Exams
-TODO
+The Exam Ui will look similar to the task ui (as described below).
+The Exam feature will mostly be developed by @needToRoll
 
 # Tasks Ui
-TODO
+We all agreed that we are not longer happy with the current look of the task ui and decided to do something similar to google inbox with the accordion popout thingy.
+![Inbox popout](http://imgur.com/a/F7ZW0)
+@needToRoll will implement such a component when he's implementing the exam ui. After that the task ui will be updated.
 
 # Future
-TODO
+We are all still motivated to work on this project.
+In the next year we will have about 4 months on which we will not be able to work a lot on the project because of exams in the bms and the IPA and IdPA. But these 4 months are mainly in second part of the year (March-June).
+Joel will most likely be away for the year after this year (Summer 2018-2019) because of military service.
+Florian and Mario will be able to keep the project up and running in this time.
+
+## What do we want? What can we achieve?
+We won't be able to target a business client with the achievable features we have planned for the forseeable future so we want focus on our initial idea.
+We want to make a user friendly tool for students only.
+The first step to this goal is the beta in august.
+
+# Beta
+The beta plans can be seen on the last meetup's wiki site.
+
+We discussed some things that are important to have when we start the beta but are not actual features for the product.
+* Mailbox (for instance support@outcobra.school) @jmesserli
+* Description of implemented and planned features (some thing like a news feed)
+* Story of the project and the devs
+* Story of the name
+* Social Media/Marketing Channels (for instance Twitter)
+* Logo @needToRoll
+
+We also gathered some ideas how we could get more beta users for our product.
+* BIT-Apprentices
+* Cards (With logo, url, short description)
+
+If we are funny enough we could also start something like a bug bounty programm to reward those who find and report bugs to us.
