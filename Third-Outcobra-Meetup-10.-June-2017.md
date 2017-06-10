@@ -54,7 +54,7 @@ The Exam feature will mostly be developed by @needToRoll
 
 # Tasks Ui
 We all agreed that we are not longer happy with the current look of the task ui and decided to do something similar to google inbox with the accordion popout thingy.
-![Inbox popout](http://imgur.com/a/F7ZW0)
+![Inbox popout](http://imgur.com/LOylvBV)
 @needToRoll will implement such a component when he's implementing the exam ui. After that the task ui will be updated.
 
 # Future
