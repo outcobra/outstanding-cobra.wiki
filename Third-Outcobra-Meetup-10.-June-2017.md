@@ -1,7 +1,7 @@
 # 3rd Outcobra Meetup / Planning Meeting
 
 > Date: 10. June 2017
-> You can find the original notes here: *link*
+> You can find the original notes [here](https://files.acrobat.com/a/preview/c95306cf-5a24-4cb0-8680-5dcdb5c6cf9f)
 
 [TOC]
 
