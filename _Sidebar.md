@@ -9,3 +9,6 @@
 * [Browser compatibility](https://github.com/outcobra/outstanding-cobra/wiki/Browser-compatibility)
 * [Frontend Testing](https://github.com/outcobra/outstanding-cobra/wiki/Frontend-Testing)
 * [MockUps](https://github.com/outcobra/outstanding-cobra/wiki/MockUps)
+
+# Others
+* Beta
