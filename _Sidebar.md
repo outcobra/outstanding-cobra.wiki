@@ -11,4 +11,4 @@
 * [MockUps](https://github.com/outcobra/outstanding-cobra/wiki/MockUps)
 
 # Others
-* Beta
+* [Beta](https://github.com/outcobra/outstanding-cobra/wiki/Beta)
