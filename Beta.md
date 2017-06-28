@@ -17,4 +17,4 @@
 * Define bug bounty-content
 * Impressum
 * Logo 
-  * I met Nico last tuesday and we should have first examples within next week. I planned another meeting at the 15. of july. He was very happy about the fakt that we asked him for help. He offered us help about designing the business-cards as well. 
+  * I met Nico last tuesday and we should have first examples within next week. I planned another meeting at the 15. of july. He was very happy about the fact that we asked him for help. He offered us help about designing the business-cards as well. 
