@@ -45,8 +45,9 @@ For the sake of productivity (which we hope to achieve) we will explicitly assig
 |      |                                          | Feature freeze is 4.8.2017               |                |
 | 10   | Terms of use                             | @needToRoll                              | 29.7.2017      |
 | 11   | fix build                                | fml and kms @M4R1KU                      | 4.8.2017       |
-| 11   | Frontend updating                        | Some/Many frontend deps should be updated (only if enough time) |                |
-
+| 11   | Frontend updating                        | Some/Many frontend deps should be updated (only if enough time) ||               
+| 12   | Update backend dependencies              | Look at VersionEye (without Auth0) |Only if there is time|
+| 13   | Multi-platform-testing | Test all the futures on multiple devices and browsers manually @needToRoll |06.08.2017|
 ## Exam Ui & Marks Ui - current state
 
 ### Exam Ui
