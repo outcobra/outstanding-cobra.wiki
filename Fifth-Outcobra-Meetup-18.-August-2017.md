@@ -7,5 +7,12 @@
 
 # Agenda Items
 
-* ​
-
+* ​Beta
+* After Beta Start
+  * Feature Discussion
+    * Semester Changer Implementation
+    * Timetable Implementation
+    * A lot more....
+  * Feature Prio
+* Auth0 (probably)
+* Issues & Debts
