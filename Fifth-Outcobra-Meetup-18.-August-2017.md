@@ -20,7 +20,7 @@
 
 We are getting a new [netcup server](https://www.netcup.de/bestellen/produkt.php?produkt=1765) for the beta. This will be provisioned and set up on saturday.
 
-##Timeline
+## Timeline
 
 We aim to have the textual content deployed until tomorrow evening, 2017-08-19. The following day, everything should be ready for release at noon and deployed to beta (nereid) in the evening.
 
