@@ -20,9 +20,26 @@ The semester-chooser allows the user to choose wich semester he want to work wit
 Trough that, we can fix the problem with the bad overview and user guidance on the mark view as well.
 
 After a longer desussion we agreed on the following solution: (simplyfied database structure)
-![DB](https://drive.google.com/open?id=1ANUb-kTh_HV5zVvQbIumkiYzZ48fdkrq)
+![DB](https://raw.githubusercontent.com/outcobra/docs/master/domain-model/erd/semester_redesign_db_simpel.png)
+
+## 2. Security Audit
+We are going to do security audits and we try to get a non-commercial license.
+ 
+## 3. Sprints
+Because we are not really living the scrum life we decided to let the sprints die.
+
+## 4. Release-Planning
+We are going to fully automate our release porcess.
+Therefore we have to take care of the following things:
+ * <since>
+ * version number
+ * tagging
+ * jar publishing on github
 
 
+## 5. Issues and Enhancements
+All of them are either minor or related to the semester handling.
+Based on that we came to the conclusion that we want to invest all of our power into the semester chooser and get back to the other issues later.
 
 
 
